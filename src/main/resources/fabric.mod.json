@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "ironchests_tweaks",
+  "version": "${version}",
+  "name": "Iron Chests Tweaks",
+  "description": "Compatibility layer for Iron Chests + Mouse Tweaks + Inventory Essentials",
+  "authors": ["NotchApple"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.notchapple.ironchests_tweaks.IronChestsTweaksClient"
+    ]
+  },
+  "mixins": [
+    "ironchests_tweaks.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "ironchest": "*",
+    "mousetweaks": "*",
+    "inventoryessentials": "*"
+  }
+}
